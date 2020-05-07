@@ -1,3 +1,4 @@
 [0504-회고 || 0505-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0504-%ED%9A%8C%EA%B3%A0-%7C%7C-0505-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 [0505-회고 || 0506-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0505-%ED%9A%8C%EA%B3%A0-%7C%7C-0506-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+[0506-회고 || 0507-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0506-%ED%9A%8C%EA%B3%A0-%7C%7C-0507-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 [[FE] 우분투에서 프론트 파일 빌드하기](https://github.com/codesquad-member-2020/baseball-09/wiki/%5BFE%5D-%EC%9A%B0%EB%B6%84%ED%88%AC%EC%97%90%EC%84%9C-%ED%94%84%EB%A1%A0%ED%8A%B8-%ED%8C%8C%EC%9D%BC-%EB%B9%8C%EB%93%9C%ED%95%98%EA%B8%B0)
