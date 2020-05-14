@@ -4,5 +4,5 @@
 - [0507-회고 || 0508-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0507-%ED%9A%8C%EA%B3%A0-%7C%7C-0508-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [0509,0510-회고 || 0511-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0509,-0510-%ED%9A%8C%EA%B3%A0-%7C%7C-0511-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [0511-회고 || 0512-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0511-%ED%9A%8C%EA%B3%A0-%7C%7C-0512-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [0512-회고 || 0513-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0511-%ED%9A%8C%EA%B3%A0-%7C%7C-0512-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [0513-회고 || 0514-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0511-%ED%9A%8C%EA%B3%A0-%7C%7C-0512-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [0512-회고 || 0513-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0512-%ED%9A%8C%EA%B3%A0-%7C%7C-0513-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [0513-회고 || 0514-스크럼](https://github.com/codesquad-member-2020/baseball-09/wiki/0513-%ED%9A%8C%EA%B3%A0-%7C%7C-0514-%EC%8A%A4%ED%81%AC%EB%9F%BC)
